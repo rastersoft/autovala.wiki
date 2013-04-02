@@ -31,7 +31,7 @@ files, of course. The folder hierarchy is:
 
 By default, Autovala will compile all the .vala source files located inside SRC and its subfolders into a single binary called like the project's name. How to generate libraries or several binaries is explained in the tricks section.
 
-INSTALL is the folder where to build everything. Usually you just enter into it and type 'cmake ..' to generate the makefiles.
+INSTALL is the folder where to build everything. More about it later.
 
 As can be supposed, DOC has to contain the documentation, and PO will contain the files with translatable strings. These strings are extracted from the .vala files and the .ui ones (from glade).
 
@@ -47,26 +47,20 @@ file with:
 
         autovala refresh
         
-Now the .avprj has all the guessed info about your project, so you can
-check and modify it if you want (more on that later), or create the CMakeLists
-files from that data using:
+When using this command, Autovala will guess all the info about your project and put it in the .avprj file, so you can check and modify it if you want (more on that later). If everything is OK, just create the CMakeLists files from that data using:
 
         autovala cmake
 
-Since it's very common to call those two commands, one after the other,
-you can just use:
+Now you can go to the INSTALL folder and type 'cmake ..' to generate the makefiles for compile your project.
+You can also use *cmake .. -DBUILD_VALADOC=ON* to add Valadoc support; but remember that this is still an experimental feature that relies on some changes to the cmake for vala package, so it's possible that it doesn't work for you yet.
+
+Since it's very common to call those two commands, one after the other, you can just use:
 
         autovala update
 
-which will, first, update your .avprj file, and if there are no errors,
-will regenerate the CMakeLists files, all in one command.
+which will, first, update your .avprj file, and if there are no errors, will regenerate the CMakeLists files, all in one command.
 
 These commands can be called from any of the folders or subfolders of the
 project, because it will search for the first .avprj file located in the
 current folder or upstream.
 
-Once created the CMakeLists.txt files, just go to the folder *install/*
-and run *cmake ..* to generate the makefiles and other temporary files.
-You can also use *cmake .. -DBUILD_VALADOC=ON* to add Valadoc support.
-This is still an experimental feature, that relies on some changes to the
-cmake for vala package, so it's possible that it doesn't work for you yet.
