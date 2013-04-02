@@ -29,8 +29,19 @@ files, of course. The folder hierarchy is:
        +interface
        +local
 
-After that, you can copy the desired files into the corresponding folders
-and create your vala source files. When you are OK for the first compilation,
+By default, Autovala will compile all the .vala source files located inside SRC and its subfolders into a single binary called like the project's name. How to generate libraries or several binaries is explained in the tricks section.
+
+INSTALL is the folder where to build everything. Usually you just enter into it and type 'cmake ..' to generate the makefiles.
+
+As can be supposed, DOC has to contain the documentation, and PO will contain the files with translatable strings. These strings are extracted from the .vala files and the .ui ones (from glade).
+
+DATA is where you must put things like D-Bus activation files, .desktop files, scripts, and so on. ICONS folder and subfolders should contain the icons (in png or svg format), and Autovala will automagically take into account its size to put them in the right place.
+
+INTERFACE should contain the .ui files from Glade.
+
+Finally, LOCAL is a place where to put everything you want to get copied "as-is" into usr/share/PROJECT_NAME/.
+
+When you are OK for the first compilation,
 just use Autovala to check the folders and automatically update the .avprj
 file with:
 
