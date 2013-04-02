@@ -1,3 +1,5 @@
+# Project File Format
+
 The project file has a very simple format. Usually you don't need to
 manually edit it, but when the guesses of autovala are incorrect, you can do
 it, and your changes will be remembered each time you refresh the file.
