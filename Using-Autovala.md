@@ -1,9 +1,6 @@
-Autovala is designed as several Vala classes, so it can be embedded easily in
-other projects. My idea is to embed it as a Gedit plugin; but until then,
-you can use it from command line.
+Autovala is designed as several Vala classes, so it can be embedded easily in other projects. My idea is to embed it as a Gedit plugin; but until then, you can use it from command line.
 
-Before all, you need to install in your project folder the CMake modules for
-Vala. You can download them from launchpad using bazaar:
+Before all, you need to install in your project folder the CMake modules for Vala. The repository contains a version modified to work with Valadoc, but you can always download the last oficial version from launchpad using bazaar:
 
         bzr checkout lp:~elementary-apps/+junk/cmake-modules
         
@@ -19,7 +16,18 @@ This will create a *PROJECT_NAME.avprj* file, with the most basic info about
 your project (the format for this file will be explained later). It will also
 try to create the basic folders for a vala project, and will show a warning
 if they already exist. It will never delete a file, except the *CMakeLists*
-files, of course.
+files, of course. The folder hierarchy is:
+
+    .
+    +src
+    +install
+    +doc
+    +po
+    +data
+       +icons
+       +pixmaps
+       +interface
+       +local
 
 After that, you can copy the desired files into the corresponding folders
 and create your vala source files. When you are OK for the first compilation,
