@@ -29,7 +29,7 @@ files, of course. The folder hierarchy is:
        +interface
        +local
 
-By default, Autovala will compile all the .vala source files located inside SRC and its subfolders into a single binary called like the project's name. How to generate libraries or several binaries is explained in the [tricks section](wiki/tricks).
+By default, Autovala will compile all the .vala source files located inside SRC and its subfolders into a single binary called like the project's name. How to generate libraries or several binaries is explained in the [tricks section](tricks).
 
 INSTALL is the folder where to build everything. More about it later.
 
