@@ -1,3 +1,5 @@
+# Rules
+
 The rules followed by Autovala are the following:
 
 * All .vala files in the src/ folder belong to a binary called like the project name, and will be scanned to determine the packages needed to compile them. The .vala files in the subfolders are also added, unless there is another binary or library that already posesses that folder
