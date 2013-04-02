@@ -14,5 +14,5 @@ Autovala uses simple rules, like: "png files go to usr/share/pixmaps", and so on
 
 [Using autovala](Using-Autovala)  
 [Project file format (needed for manual editing)](Project-File-Format)  
-[Keeping your changes](Keeping-Your-Changes): needed when you manually edit the .avprj file  
+[Keeping your changes](Keeping-your-changes): needed when you manually edit the .avprj file  
 [Autovala tricks](tricks)  
