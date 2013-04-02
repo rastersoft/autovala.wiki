@@ -13,5 +13,5 @@ This is what Autovala does. This process is done in three steps:
 Autovala uses simple rules, like: "png files in data/pixmaps go to usr/share/pixmaps", and so on. It even takes into account things like the size and type of picture. For a detailed (and, maybe, boring) explanation of the rules followed by Autovala, check [rules page](wiki/Rules).
 
 [Using autovala](wiki/Using-Autovala)  
-[Project file format (needed for manual editing)](wiki/Project-File-Format)
-[Keeping your changes](wiki/Keeping-Your-Changes): needed when you manually edit the .avprj file
+[Project file format (needed for manual editing)](wiki/Project-File-Format)  
+[Keeping your changes](wiki/Keeping-Your-Changes): needed when you manually edit the .avprj file  
