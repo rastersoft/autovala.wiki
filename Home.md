@@ -10,4 +10,4 @@ This is what Autovala does. This process is done in three steps:
 * It also peeks the source files to determine which Vala packages they need, and generate automagically that list
 * After that (and after allowing the user to check, if (s)he wishes, the project file), it uses that project file to generate the needed CMakeLists files
 
-[Using autovala]
+[Using autovala](Using-Autovala)
