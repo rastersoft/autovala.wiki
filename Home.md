@@ -6,9 +6,11 @@ The idea is quite simple: CMake is very powerful, but writting the CMakeLists fi
 
 This is what Autovala does. This process is done in three steps:
 
-* First, Autovala checks all the folders and files, and writes a project file with the type of each file
+* First, Autovala checks all the folders and files, and creates a project with the type of each file
 * It also peeks the source files to determine which Vala packages they need, and generate automagically that list
 * After that (and after allowing the user to check, if (s)he wishes, the project file), it uses that project file to generate the needed CMakeLists files
+
+Autovala uses simple rules, like: "png files in data/pixmaps go to usr/share/pixmaps", and so on. It even takes into account things like the size and type of picture. For a detailed explanation of the rules followed by Autovala, check [rules page](wiki/Rules).
 
 [Using autovala](wiki/Using-Autovala)  
 [Project file format (needed for manual editing)](wiki/Project-File-Format)
