@@ -1,3 +1,5 @@
+# Keeping your changes
+
 By default, nearly all the lines in the project file starts with an asterisk.
 Those lines contains automatically created commands, and every time the user
 launches the command "autovala refresh", they are deleted and recreated using
