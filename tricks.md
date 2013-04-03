@@ -8,7 +8,7 @@ To do so, just put in one (no matter which) of the *.vala* source files the foll
 
     const string project_version="XX.YY.ZZ";
 
-As expected, this will define a global string with the version number inside. The interesting thing is that Autovala will peek inside all the source files for this kind of string, and will use it whenever it needs a version number. For binaries maybe is not really very useful, but for libraries it is, because there you can set the major and minor version numbers, and they will be used for the library itself, the *.vapi* file, the *.gir* introspection file, and in the future, for the *.pc* file.
+As expected, this will define a global string with the version number inside. The interesting thing is that Autovala will peek inside all the source files for this kind of string, and will use it whenever it needs a version number. For binaries maybe is not really very useful, but for libraries it is, because there you can set the major and minor version numbers, and they will be used for the library itself, the *.vapi* file and in the future, for the *.pc* file. The *.gir* introspection file uses the version number *major.0* instead of *major.minor*.
 
 The format for the version number can be both XX.YY or XX.YY.ZZ, but X, Y and Z must be numbers. So you can use *0.5.34* or *12.5* as version numbers, but not *1.4rc1*, *7*...
 
