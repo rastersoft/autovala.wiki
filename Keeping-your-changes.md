@@ -44,7 +44,7 @@ Let's say that the version number is incorrect; we want the version number
         project_name: autovala
         vala_version: 0.16
         *po: po
-    
+
         *vala_binary: src/autovala
         *version: 0.1.0
         *vala_package: posix

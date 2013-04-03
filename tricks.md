@@ -41,7 +41,7 @@ And let's suppose that you want to compile *file5.vala* and *file6.vala* as a di
 
         *vala_binary: src/myproject
         [several commands specific of this binary]
-    
+
 What we have to do is add a new *vala_binary* command to the file, specifying the path and the executable name we want (and WITHOUT an asterisk before; read [Keeping your changes](wiki/Keeping-Your-Changes) to understand why). So edit it and add this:
 
         ### AutoVala Project ###
