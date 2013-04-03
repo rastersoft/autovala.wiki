@@ -43,9 +43,7 @@ INTERFACE should contain the .ui files from Glade.
 
 Finally, LOCAL is a place where to put everything you want to get copied "as-is" into usr/share/PROJECT_NAME/.
 
-When you are OK for the first compilation,
-just use Autovala to check the folders and automatically update the .avprj
-file with:
+When you are OK for the first compilation, just use Autovala to check the folders and automatically update the .avprj file with:
 
         autovala refresh
         
