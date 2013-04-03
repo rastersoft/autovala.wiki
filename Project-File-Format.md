@@ -28,12 +28,13 @@ After that, it comes several commands, some of them repeated several times, to s
 
             vala_binary: src/test_file
                       
-   says that the src folder contains the source files to create the binary test_file.  
+   says that the src folder contains the source files to create the binary test_file.
+  
    After this command will come several subcommands that specifies details about this binary. Those are:
              
    * version: contains the version of this binary file. It is more useful when creating libraries. If it is not set manually in the project file, Autovala will check the source files for a global variable with the format:
              
-                    const string project_version="X.Y.Z";
+                const string project_version="X.Y.Z";
                
    and will use that number as version. If it is unable to find it in none of the source files, then it will use 1.0.0 by default.
              
@@ -41,7 +42,7 @@ After that, it comes several commands, some of them repeated several times, to s
                
    * compile_options: contains the options to pass to the Vala compiler. Example:
    
-                    compile_options: -X -O2
+                compile_options: -X -O2
 
    * vala_package: specify a package that must be added with --pkg=... to the vala compiler. These are automatically found by Autovala by reading the sources and processing the "Using" directives
                   
