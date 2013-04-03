@@ -54,4 +54,4 @@ To get the sources, just use
 
     git clone http://git.gnome.org/browse/valadoc
 
-Then, don't forget to uninstall the default Valadoc, and install the packages libgee-0.8-dev and libgraphviz-dev, and then just run *./autogen.sh*, *make* and *sudo make install*.
+Then, don't forget to uninstall the **valadoc** and **libvaladoc1** packages, install the packages **libgee-0.8-dev** and **libgraphviz-dev**, and then just run *./autogen.sh*, *make*, *sudo make install* and *sudo ldconfig*.
