@@ -20,16 +20,16 @@ try to create the basic folders for a vala project, and will show a warning
 if they already exist. It will never delete a file, except the *CMakeLists*
 files, of course. The folder hierarchy is:
 
-    .
-    +src
-    +install
-    +doc
-    +po
-    +data
-       +icons
-       +pixmaps
-       +interface
-       +local
+        .
+        +src
+        +install
+        +doc
+        +po
+        +data
+           +icons
+           +pixmaps
+           +interface
+           +local
 
 By default, Autovala will compile all the .vala source files located inside SRC and its subfolders into a single binary called like the project's name. How to generate libraries or several binaries is explained in the [tricks section](tricks).
 
