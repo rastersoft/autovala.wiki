@@ -59,7 +59,7 @@ After that, it comes several commands, some of them repeated several times, to s
         
  * icon: followed by the category and the icon path/name. Autovala will determine the icon size and use it to copy it to the right place (only if it's a .png file; it it's a .svg will copy to "scalable"). Also, by default, the category will be "apps", unless it is a .svg with "-symbolic"; in that case will be put in the "status" category. Example:
 
-                icon: apps finger.svg
+            icon: apps finger.svg
       
  * pixmap: followed by a picture filename. Will be copied to share/pixmaps
 
@@ -67,9 +67,9 @@ After that, it comes several commands, some of them repeated several times, to s
        
  * dbus_service: the file specified is a D-Bus service. The file must be written as a classic D-Bus service file, but prefixing the binary filename with @DBUS_PREFIX@. Example from Cronopete:
               
-                [D-BUS Service]
-                Name=com.rastersoft.cronopete
-                Exec=@DBUS_PREFIX@/bin/cronopete
+            [D-BUS Service]
+            Name=com.rastersoft.cronopete
+            Exec=@DBUS_PREFIX@/bin/cronopete
               
    This allows to use cmake to install everything in a temporary folder, and ensure that the Exec entry points to the right place. This is important when using these CMakeLists files for creating a *.deb* or *.rpm* package.
               
@@ -83,12 +83,12 @@ After that, it comes several commands, some of them repeated several times, to s
            
  * include: allows to include the specified file in the CMakeLists of its path. This allows to manually add CMake statements. Example:
          
-                include: src/mycmake.txt
+            include: src/mycmake.txt
          
    will append the contents of the file *mycmake.txt*, located in the *src/* folder, to the end of the *CMakeLists.txt* file also located in the *src/* folder
          
  * ignore: the path that follows will be ignored when Autovala guesses each file. Examples:
-        
-        ignore: src/PROG/test.vala will ignore the file test.vala when automatically creating the PROG binary
-                                   
-        ignore: src/OTHER will ignore the folder OTHER when creating binaries
+
+            ignore: src/PROG/test.vala will ignore the file test.vala when automatically creating the PROG binary
+
+            ignore: src/OTHER will ignore the folder OTHER when creating binaries
