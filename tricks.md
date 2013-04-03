@@ -1,5 +1,15 @@
 # Tricks for Autovala
 
+## Setting the version number
+
+To simplify the maintenance of the code, Autovala allows to set the version number in an easy way inside the source code of your binary or library. That way you will always be sure to use the right number both for the *About* and *--version* commands, and for the library major and minor values.
+
+To do so, just put in one (no matter which) of the *.vala* source files the following statement:
+
+    const string project_version="XX.YY.ZZ";
+
+As expected, this will define a global string with the version number inside. The interesting thing is that Autovala will peek inside all the source files for this kind of string, and will use it whenever it needs a version number. For binaries maybe is not really very useful, but for libraries it is, because there you can set the major and minor version numbers, and they will be used for the library itself, the *.vapi* file, the *.gir* introspection file, and in the future, for the *.pc* file.
+
 ## Creating several binaries
 
 By default, Autovala presumes that every source file inside *src* or its subdirectories belongs to a single binary. But maybe you want to generate several binaries because your program needs several executables.
@@ -45,6 +55,10 @@ Save it and run 'autovala update'. If you edit again the project file, you will 
 ## Creating libraries
 
 Creating a library is as easy as editing the project file and replacing the command *vala_binary* with *vala_library* and running again 'autovala update'.
+
+When creating a library, Autovala will peek the source files and check the namespace used inside. If all files uses the same namespace, it will use it, by default, as the name for the library, and also to generate the *.vapi* and *.gir* files (and, in the future, the *.pc* file for pkg-config). Of course, is possible to set this name manually by editing the project file and modifying the command **namespace**.
+
+The major and minor numbers for the library are taken from the version number set by the user (read the entry [#Setting the version number]).
 
 ## Compiling Valadoc in Ubuntu
 
