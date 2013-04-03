@@ -10,6 +10,8 @@ To do so, just put in one (no matter which) of the *.vala* source files the foll
 
 As expected, this will define a global string with the version number inside. The interesting thing is that Autovala will peek inside all the source files for this kind of string, and will use it whenever it needs a version number. For binaries maybe is not really very useful, but for libraries it is, because there you can set the major and minor version numbers, and they will be used for the library itself, the *.vapi* file, the *.gir* introspection file, and in the future, for the *.pc* file.
 
+The format for the version number can be both XX.YY or XX.YY.ZZ, but X, Y and Z must be numbers. So you can use *0.5.34* or *12.5* as version numbers, but not *1.4rc1*, *7*...
+
 ## Creating several binaries
 
 By default, Autovala presumes that every source file inside *src* or its subdirectories belongs to a single binary. But maybe you want to generate several binaries because your program needs several executables.
@@ -58,7 +60,7 @@ Creating a library is as easy as editing the project file and replacing the comm
 
 When creating a library, Autovala will peek the source files and check the namespace used inside. If all files uses the same namespace, it will use it, by default, as the name for the library, and also to generate the *.vapi* and *.gir* files (and, in the future, the *.pc* file for pkg-config). Of course, is possible to set this name manually by editing the project file and modifying the command **namespace**.
 
-The major and minor numbers for the library are taken from the version number set by the user (read the entry [Setting the version number](tricks#setting-the-version-number).
+The major and minor numbers for the library are taken from the version number set by the user (read the entry [Setting the version number](tricks#setting-the-version-number) ).
 
 ## Compiling Valadoc in Ubuntu
 
