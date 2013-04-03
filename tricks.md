@@ -58,7 +58,7 @@ Creating a library is as easy as editing the project file and replacing the comm
 
 When creating a library, Autovala will peek the source files and check the namespace used inside. If all files uses the same namespace, it will use it, by default, as the name for the library, and also to generate the *.vapi* and *.gir* files (and, in the future, the *.pc* file for pkg-config). Of course, is possible to set this name manually by editing the project file and modifying the command **namespace**.
 
-The major and minor numbers for the library are taken from the version number set by the user (read the entry [#Setting the version number]).
+The major and minor numbers for the library are taken from the version number set by the user (read the entry [Setting the version number](#Setting-the-version-number).
 
 ## Compiling Valadoc in Ubuntu
 
