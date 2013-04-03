@@ -2,9 +2,9 @@
 
 ## Creating several binaries
 
-By default, Autovala presumes that every source file inside SRC or its subdirectories belongs to a single binary. But maybe you want to generate several binaries because your program needs several executables.
+By default, Autovala presumes that every source file inside *src* or its subdirectories belongs to a single binary. But maybe you want to generate several binaries because your program needs several executables.
 
-Let's suppose that you have a project called *myproject*, with a folder hierarchy like this:
+Let's suppose that you have a project called *myproject*, with a folder hierarchy inside *src* like this:
 
     src
      +file1.vala
