@@ -18,7 +18,7 @@ Let's suppose that you have a project called *myproject*, with a folder hierarch
          +file6.vala
 
 
-And let's suppose that you want to compile *file5.vala* and *file6.vala* as a different executable called *otherprogram*. By default, after running 'autovala refresh', it will create a single executable called *myproject*, using all the source files (*file1.vala* to *file6.vala*), and the *.avprj* file will look like this:
+And let's suppose that you want to compile *file5.vala* and *file6.vala* as a different executable called *otherprogram*. By default, after running 'autovala refresh', it will create a single executable called *myproject*, using all the source files ( *file1.vala* to *file6.vala* ), and the *.avprj* file will look like this:
 
     ### AutoVala Project ###
     autovala_version: 2
