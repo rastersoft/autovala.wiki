@@ -45,3 +45,13 @@ Save it and run 'autovala update'. If you edit again the project file, you will 
 ## Creating libraries
 
 Creating a library is as easy as editing the project file and replacing the command *vala_binary* with *vala_library* and running again 'autovala update'.
+
+## Compiling Valadoc in Ubuntu
+
+At the time of writing this, the version of Valadoc shipped with Ubuntu 12.10 has a bug and sometimes fails. The solution is to manually compile it from the sources.
+
+To get the sources, just use
+
+    git clone http://git.gnome.org/browse/valadoc
+
+Then, don't forget to uninstall the default Valadoc, and install the packages libgee-0.8-dev and libgraphviz-dev, and then just run *./autogen.sh*, *make* and *sudo make install*.
