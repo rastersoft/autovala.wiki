@@ -1,6 +1,6 @@
 * version 0.10.0 (2013-04-07)
     * Allows to link an executable with a library from the same project
-    * Now Autovala itself is a shared library, and the command line uses it
+    * Now Autovala itself is a shared library, and the command line binary uses it
     * Fixed several bugs in the .pc generation
     * Fixed the installation paths for include files
 * version 0.9.0 (2013-04-06)
