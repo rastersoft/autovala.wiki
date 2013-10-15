@@ -6,6 +6,8 @@
 * [Linking an executable against a library from the same project](tricks#linking-an-executable-against-a-library-from-the-same-project)
 * [Compiling Valadoc in Ubuntu](tricks#compiling-valadoc-in-ubuntu)
 * [Using D-Bus service files](tricks#using-d-bus-service-files)
+* [Special-Variables in CMake](tricks#special-variables-in-cmake)
+* [Using GIO, GIO-unix, GObject or GModule packages](tricks#using-gio-gio-unix-gobject-or-gmodule-packages)
 
 ## Setting the version number
 
