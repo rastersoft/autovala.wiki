@@ -1,4 +1,4 @@
-%Autovala-rules(7)
+Autovala-rules(7)
 
 # NAME
 
