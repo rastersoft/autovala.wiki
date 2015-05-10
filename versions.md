@@ -1,3 +1,21 @@
+* version 0.99.25 (2015-05-10)
+   * Now allows to generate PKGBUILD files for Arch's Pacman that support to download the sources from a repository (like GitHub)
+   * Added packaging files for the Gedit-Plugin
+   * Now, if it is not possible to determine to which package belongs a file, the package generation process will not be stopped
+   * Fixed some extra bugs in the PGBUILD generation process
+* version 0.99.24 (2015-05-09)
+   * Now uses separated .base files when creating deb, rpm or pacman packages
+* version 0.99.23 (2015-05-07)
+   * Added support for creating preliminar PACMAN's PKGBUILD files
+   * Fixed bug when extracting translation strings in non-ascii, UTF-8 format
+   * Removed (hope this one for all) the [type: gettext/glade] entry
+* version 0.99.22 (2015-04-26)
+   * Better use of the VERSION field in packages
+* version 0.99.21 (2015-04-23)
+   * Now sets the right permissions to DEB and RPM files
+   * Added msgfmt as dependency for programs
+   * Now fills the SECTION field in DEB packages
+   * Add bash-completion.pc as dependency when there are bash-completion files
 * version 0.99.20 (2015-04-12)
    * Now adds the field VERSION in the DEBIAN/CONTROL file
    * Allows to set files that must be present during build (needed for readline, since it doesn't have pkg-config file)
