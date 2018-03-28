@@ -4,7 +4,28 @@
 
 Autovala tricks - Several tricks for Autovala
 
-### I migrated to Meson from CMake, but my libraries seems to not being installed...
+### How to add notes for translators
+
+*Xgettext* allows to add notes for translators in the code by adding a comment before the line with the translatable string. It is possible to specify that by adding a *po_comment_tag* statement in the .avprj file's header.
+
+An example: if you just add:
+
+    po_comment_tag:
+
+when launching *autovala po*, every comment located in the previous line of a translatable string will be added as *notes for translators*. But since this is not always desirable, and it is better to add only specific comments, it is possible to add a keyword to filter only the comments that start with that keyword. So if you add:
+
+    po_comment_tag: TRANSLATOR
+
+and you have in your code the following lines:
+
+    // this comment is a normal comment
+    var a = _("a translatable string");
+    // TRANSLATOR this is a note for the translator
+    var b = _("another translatable string");
+
+Then the first translatable string won't have a note, but the second one will have it.
+
+### I migrated to Meson from CMake, but my libraries seems to not being installed
 
 Meson installs libraries at */usr/lib/x86_64-linux-gnu*, while CMake installs them at */usr/lib*. Ensure that you remove any old library from */usr/lib* and */usr/local/lib*.
 
@@ -109,7 +130,7 @@ The **rules** file is designed to be compatible with **launchpad**. Also it is p
     ./debian/rules build
     ./debian/rules binary-arch
 
-It is possible to create a template control file at **packages/control.base**. In this file you can manually add entries that you want to be included in the final **control** file for Debian packages. Its syntax is exactly the same than the final **control** file. Autovala will honor these entries and will use them instead the ones generated automatically, with one exception: the dependencies defined in this file will not overrule the automatic ones, but will be added to them. That way, if autovala is unable to detect that your program needs, let's say, *pandoc* to be run, you can put it in this file and it will be added to the dependency list.
+It is possible to manually modify the **packages/control** file, adding new entries that you want to be included in the final **control** file for Debian packages. Autovala will honor these entries and will use them instead the ones generated automatically, with the following exceptions: **Maintainer** (which will be asked when running *autovala deb*), **Build-Depends**, **Depends** and **Version**. Thus, you can edit the description or the priority manually, and the changes will be kept.
 
 You can manually edit the files **preinst**, **prerm**, **postinst** and **postrm** in the **debian** folder, and the changes will be kept if you run again the package generation.
 
