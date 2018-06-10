@@ -263,6 +263,6 @@ All the statements inside an **if else end** block are marked as manual to ensur
 ## AUTHOR
 
 Sergio Costas Rodriguez  
-raster@rastersoft.com  
+rastersoft@gmail.com  
 http://www.rastersoft.com  
-http://github.com/rastersoft  
+http://gitlab.com/rastersoft  

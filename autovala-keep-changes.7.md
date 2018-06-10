@@ -82,6 +82,6 @@ Now the change will remain, no matter how many times **autovala refresh** or **a
 ## AUTHOR
 
 Sergio Costas Rodriguez  
-raster@rastersoft.com  
+rastersoft@gmail.com  
 http://www.rastersoft.com  
-http://github.com/rastersoft  
+http://gitlab.com/rastersoft/autovala

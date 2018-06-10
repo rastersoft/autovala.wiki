@@ -207,6 +207,6 @@ Everytime you run **autovala cmake** or **autovala update**, the CMAKE scripts c
 ## AUTHOR
 
 Sergio Costas Rodriguez  
-raster@rastersoft.com  
+rastersoft@gmail.com  
 http://www.rastersoft.com  
-http://github.com/rastersoft  
+http://gitlab.com/rastersoft/autovala
