@@ -91,6 +91,6 @@ When Autovala searchs the packages, it uses only the versions available for the 
 ## AUTHOR
 
 Sergio Costas Rodriguez  
-raster@rastersoft.com  
+rastersoft@gmail.com  
 http://www.rastersoft.com  
-http://github.com/rastersoft  
+http://gitlab.com/rastersoft/autovala
